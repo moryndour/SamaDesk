@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tableau de bord — SamaDesk</title>
+  <link rel="stylesheet" href="../css/app.css">
+</head>
+<body>
+<div class="app-shell">
+  <aside class="sidebar">
+    <a class="brand" href="dashboard.html"><span class="brand-mark">S</span><span>SamaDesk</span></a>
+    <span class="sidebar-label">MENU PRINCIPAL</span>
+    <nav class="nav-list" aria-label="Navigation principale"><a class="nav-link active" href="dashboard.html"><span class="nav-symbol">▦</span>Tableau de bord</a>\n<a class="nav-link " href="nouvelle-demande.html"><span class="nav-symbol">＋</span>Nouvelle demande</a>\n<a class="nav-link " href="mes-demandes.html"><span class="nav-symbol">▤</span>Mes demandes</a>\n<a class="nav-link " href="notifications.html"><span class="nav-symbol">♧</span>Notifications</a>\n<a class="nav-link " href="profil.html"><span class="nav-symbol">◉</span>Mon profil</a></nav>
+    <div class="sidebar-bottom">
+      <div class="profile-mini"><span class="avatar">U</span><span><strong>Mon espace</strong><small>Compte utilisateur</small></span></div>
+    </div>
+  </aside>
+  <main class="main-area">
+    <header class="topbar"><span class="topbar-title">ESPACE PERSONNEL</span><div class="topbar-actions"><a class="notification-link" href="notifications.html" aria-label="Notifications">♧<span class="notification-dot"></span></a><span class="avatar">U</span></div></header>
+    <div class="page-content">
+<div class="page-heading"><div><span class="eyebrow">VOTRE ACTIVITÉ</span><h1>Tableau de bord</h1><p>Retrouvez ici un aperçu de vos demandes.</p></div><a class="button button-primary" href="nouvelle-demande.html">＋ Nouvelle demande</a></div>
+<section class="stats-grid" aria-label="Résumé de vos demandes">
+  <article class="stat-card"><div class="stat-head"><span>Total des demandes</span><span class="stat-symbol">▤</span></div><div class="stat-value" id="totalDemandes">—</div><div class="stat-caption">Toutes vos demandes</div></article>
+  <article class="stat-card"><div class="stat-head"><span>En attente</span><span class="stat-symbol">◷</span></div><div class="stat-value" id="demandesEnAttente">—</div><div class="stat-caption">En cours de traitement</div></article>
+  <article class="stat-card"><div class="stat-head"><span>Traitées</span><span class="stat-symbol">✓</span></div><div class="stat-value" id="demandesTraitees">—</div><div class="stat-caption">Demandes ayant reçu une réponse</div></article>
+</section>
+<div class="content-grid">
+  <section class="panel"><div class="panel-header"><h2>Demandes récentes</h2><a href="mes-demandes.html">Voir tout →</a></div>
+    <div class="table-wrap"><table class="data-table"><thead><tr><th>Référence</th><th>Objet</th><th>Date</th><th>Statut</th></tr></thead><tbody id="demandesRecentes"><tr><td class="empty-cell" colspan="4"><div class="empty-state"><div class="empty-icon">▤</div><h3>Aucune demande pour le moment</h3><p>Vos demandes apparaîtront ici une fois que vous en aurez créé une.</p><a class="button button-soft" href="nouvelle-demande.html">Faire une demande</a></div></td></tr></tbody></table></div>
+  </section>
+  <aside class="panel quick-card"><span class="eyebrow">BESOIN D'AIDE ?</span><h3>Une nouvelle demande ?</h3><p>Expliquez votre besoin et envoyez-le à l'administration en quelques étapes.</p><a class="button button-primary button-full" href="nouvelle-demande.html">Créer une demande</a></aside>
+</div>
+</div>
+  </main>
+</div>
+</body>
+</html>

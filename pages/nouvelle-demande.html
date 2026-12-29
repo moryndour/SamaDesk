@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nouvelle demande — SamaDesk</title>
+  <link rel="stylesheet" href="../css/app.css">
+</head>
+<body>
+<div class="app-shell">
+  <aside class="sidebar">
+    <a class="brand" href="dashboard.html"><span class="brand-mark">S</span><span>SamaDesk</span></a>
+    <span class="sidebar-label">MENU PRINCIPAL</span>
+    <nav class="nav-list" aria-label="Navigation principale"><a class="nav-link " href="dashboard.html"><span class="nav-symbol">▦</span>Tableau de bord</a>\n<a class="nav-link active" href="nouvelle-demande.html"><span class="nav-symbol">＋</span>Nouvelle demande</a>\n<a class="nav-link " href="mes-demandes.html"><span class="nav-symbol">▤</span>Mes demandes</a>\n<a class="nav-link " href="notifications.html"><span class="nav-symbol">♧</span>Notifications</a>\n<a class="nav-link " href="profil.html"><span class="nav-symbol">◉</span>Mon profil</a></nav>
+    <div class="sidebar-bottom">
+      <div class="profile-mini"><span class="avatar">U</span><span><strong>Mon espace</strong><small>Compte utilisateur</small></span></div>
+    </div>
+  </aside>
+  <main class="main-area">
+    <header class="topbar"><span class="topbar-title">ESPACE PERSONNEL</span><div class="topbar-actions"><a class="notification-link" href="notifications.html" aria-label="Notifications">♧<span class="notification-dot"></span></a><span class="avatar">U</span></div></header>
+    <div class="page-content">
+<div class="page-heading"><div><span class="eyebrow">FORMULAIRE</span><h1>Nouvelle demande</h1><p>Décrivez votre besoin avec le plus de précision possible.</p></div></div>
+<section class="panel form-panel">
+  <form id="formDemande">
+    <div class="form-grid">
+      <div class="form-group"><label for="typeDemande">Type de demande</label><select class="form-control" id="typeDemande" name="typeDemande" required><option value="">Choisir une catégorie</option><option value="Attestation">Demande d'attestation</option><option value="Information">Demande d'information</option><option value="Assistance">Assistance</option><option value="Réclamation">Réclamation</option><option value="Autre">Autre</option></select></div>
+      <div class="form-group"><label for="priorite">Niveau de priorité</label><select class="form-control" id="priorite" name="priorite" required><option value="">Choisir une priorité</option><option value="Normale">Normale</option><option value="Urgente">Urgente</option></select></div>
+      <div class="form-group full-width"><label for="objet">Objet de la demande</label><input class="form-control" type="text" id="objet" name="objet" placeholder="Résumez votre demande en quelques mots" required maxlength="100"></div>
+      <div class="form-group full-width"><label for="description">Description</label><textarea class="form-control" id="description" name="description" placeholder="Expliquez votre situation et précisez les informations utiles..." required></textarea><span class="form-help">Évitez de communiquer des informations personnelles sensibles.</span></div>
+      <div class="form-group full-width"><label for="pieceJointe">Pièce jointe (facultatif)</label><input class="form-control" type="file" id="pieceJointe" name="pieceJointe" accept=".pdf,.jpg,.jpeg,.png"><span class="form-help">Formats acceptés : PDF, JPG ou PNG.</span></div>
+    </div>
+    <div class="form-actions"><a class="button button-outline" href="dashboard.html">Annuler</a><button class="button button-primary" type="submit">Envoyer la demande →</button></div>
+  </form>
+</section>
+</div>
+  </main>
+</div>
+</body>
+</html>

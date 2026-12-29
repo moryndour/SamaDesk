@@ -1,0 +1,27 @@
+@import url('base.css');
+.auth-page { min-height: 100vh; background: white; }
+.auth-layout { display: grid; min-height: 100vh; grid-template-columns: .92fr 1.08fr; }
+.auth-brand { display: flex; flex-direction: column; justify-content: space-between; padding: 44px 8%; color: white; background: #153d32; }
+.brand { display: inline-flex; align-items: center; gap: 10px; font-family: 'Manrope', sans-serif; font-size: 20px; font-weight: 800; }
+.brand-mark { display: grid; width: 36px; height: 36px; place-items: center; border-radius: 11px; color: #153d32; background: #d9eee2; font-weight: 800; }
+.brand-message { max-width: 440px; padding: 60px 0; }
+.eyebrow-light { color: #a8d6bd; }
+.brand-message h1 { margin: 20px 0 16px; font-size: clamp(38px, 4.5vw, 58px); line-height: 1.12; }
+.brand-message p { max-width: 370px; color: #c5d7ce; font-size: 16px; }
+.brand-footer { color: #9cb7aa; font-size: 12px; }
+.auth-content { display: grid; padding: 40px 24px; place-items: center; }
+.auth-card { width: min(100%, 430px); }
+.auth-card h2 { margin: 11px 0 8px; font-size: 30px; }
+.auth-description { margin: 0 0 28px; color: var(--muted); }
+.auth-footnote { margin: 22px 0 0; color: var(--muted); font-size: 12px; text-align: center; }
+.auth-footnote a, .text-link { color: var(--green); font-weight: 700; }
+.auth-card .button + .button { margin-top: 11px; }
+.welcome-card { text-align: center; }
+.welcome-icon { display: grid; width: 62px; height: 62px; margin: 0 auto 24px; place-items: center; border-radius: 18px; color: var(--green); background: var(--green-soft); font: 800 28px 'Manrope', sans-serif; }
+.auth-card .form-group { text-align: left; }
+.auth-topline { margin-bottom: 30px; }
+.auth-topline a { color: var(--muted); font-size: 13px; }
+.auth-topline a:hover { color: var(--green); }
+.auth-card .button-full { margin-top: 8px; }
+.password-note { margin: 16px 0 0; color: var(--muted); font-size: 11px; line-height: 1.5; }
+@media (max-width: 800px) { .auth-layout { grid-template-columns: 1fr; } .auth-brand { min-height: 230px; padding: 25px 7%; } .brand-message { padding: 35px 0 15px; } .brand-message h1 { font-size: 36px; } .brand-footer { display: none; } .auth-content { padding: 42px 22px; } }

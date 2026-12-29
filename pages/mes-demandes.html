@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mes demandes — SamaDesk</title>
+  <link rel="stylesheet" href="../css/app.css">
+</head>
+<body>
+<div class="app-shell">
+  <aside class="sidebar">
+    <a class="brand" href="dashboard.html"><span class="brand-mark">S</span><span>SamaDesk</span></a>
+    <span class="sidebar-label">MENU PRINCIPAL</span>
+    <nav class="nav-list" aria-label="Navigation principale"><a class="nav-link " href="dashboard.html"><span class="nav-symbol">▦</span>Tableau de bord</a>\n<a class="nav-link " href="nouvelle-demande.html"><span class="nav-symbol">＋</span>Nouvelle demande</a>\n<a class="nav-link active" href="mes-demandes.html"><span class="nav-symbol">▤</span>Mes demandes</a>\n<a class="nav-link " href="notifications.html"><span class="nav-symbol">♧</span>Notifications</a>\n<a class="nav-link " href="profil.html"><span class="nav-symbol">◉</span>Mon profil</a></nav>
+    <div class="sidebar-bottom">
+      <div class="profile-mini"><span class="avatar">U</span><span><strong>Mon espace</strong><small>Compte utilisateur</small></span></div>
+    </div>
+  </aside>
+  <main class="main-area">
+    <header class="topbar"><span class="topbar-title">ESPACE PERSONNEL</span><div class="topbar-actions"><a class="notification-link" href="notifications.html" aria-label="Notifications">♧<span class="notification-dot"></span></a><span class="avatar">U</span></div></header>
+    <div class="page-content">
+<div class="page-heading"><div><span class="eyebrow">HISTORIQUE</span><h1>Mes demandes</h1><p>Consultez et retrouvez toutes les demandes que vous avez envoyées.</p></div><a class="button button-primary" href="nouvelle-demande.html">＋ Nouvelle demande</a></div>
+<div class="filter-row"><input class="form-control" type="search" id="rechercheDemande" placeholder="Rechercher une demande..." aria-label="Rechercher une demande"><select class="form-control" id="filtreStatut" aria-label="Filtrer par statut"><option value="">Tous les statuts</option><option value="En attente">En attente</option><option value="En cours">En cours</option><option value="Traitée">Traitée</option><option value="Refusée">Refusée</option></select></div>
+<section class="panel"><div class="table-wrap"><table class="data-table"><thead><tr><th>Référence</th><th>Objet</th><th>Type</th><th>Date d'envoi</th><th>Statut</th><th>Action</th></tr></thead><tbody id="tableMesDemandes"><tr><td class="empty-cell" colspan="6"><div class="empty-state"><div class="empty-icon">▤</div><h3>Vous n'avez pas encore de demande</h3><p>Lorsque vous enverrez une demande, vous pourrez suivre son évolution depuis cette page.</p><a class="button button-soft" href="nouvelle-demande.html">Créer ma première demande</a></div></td></tr></tbody></table></div></section>
+</div>
+  </main>
+</div>
+</body>
+</html>

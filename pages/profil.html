@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mon profil — SamaDesk</title>
+  <link rel="stylesheet" href="../css/app.css">
+</head>
+<body>
+<div class="app-shell">
+  <aside class="sidebar">
+    <a class="brand" href="dashboard.html"><span class="brand-mark">S</span><span>SamaDesk</span></a>
+    <span class="sidebar-label">MENU PRINCIPAL</span>
+    <nav class="nav-list" aria-label="Navigation principale"><a class="nav-link " href="dashboard.html"><span class="nav-symbol">▦</span>Tableau de bord</a>\n<a class="nav-link " href="nouvelle-demande.html"><span class="nav-symbol">＋</span>Nouvelle demande</a>\n<a class="nav-link " href="mes-demandes.html"><span class="nav-symbol">▤</span>Mes demandes</a>\n<a class="nav-link " href="notifications.html"><span class="nav-symbol">♧</span>Notifications</a>\n<a class="nav-link active" href="profil.html"><span class="nav-symbol">◉</span>Mon profil</a></nav>
+    <div class="sidebar-bottom">
+      <div class="profile-mini"><span class="avatar">U</span><span><strong>Mon espace</strong><small>Compte utilisateur</small></span></div>
+    </div>
+  </aside>
+  <main class="main-area">
+    <header class="topbar"><span class="topbar-title">ESPACE PERSONNEL</span><div class="topbar-actions"><a class="notification-link" href="notifications.html" aria-label="Notifications">♧<span class="notification-dot"></span></a><span class="avatar">U</span></div></header>
+    <div class="page-content">
+<div class="page-heading"><div><span class="eyebrow">VOS INFORMATIONS</span><h1>Mon profil</h1><p>Consultez et mettez à jour les informations de votre compte.</p></div></div>
+<section class="panel form-panel">
+  <form id="formProfil">
+    <div class="form-grid">
+      <div class="form-group full-width"><label for="profilNom">Nom complet</label><input class="form-control" type="text" id="profilNom" name="nom" placeholder="Votre nom complet" required></div>
+      <div class="form-group"><label for="profilEmail">Adresse e-mail</label><input class="form-control" type="email" id="profilEmail" name="email" placeholder="vous@exemple.com" required></div>
+      <div class="form-group"><label for="profilTelephone">Téléphone</label><input class="form-control" type="tel" id="profilTelephone" name="telephone" placeholder="Votre numéro" required></div>
+    </div>
+    <div class="form-actions"><button class="button button-primary" type="submit">Enregistrer les modifications</button></div>
+  </form>
+</section>
+<section class="panel form-panel" style="margin-top:18px">
+  <h2 style="font-size:16px;margin-bottom:8px">Sécurité du compte</h2><p class="muted" style="font-size:12px;margin-top:0">La modification du mot de passe pourra être ajoutée lorsque la logique JavaScript sera développée.</p>
+  <a class="button button-danger" href="../index.html">Se déconnecter</a>
+</section>
+</div>
+  </main>
+</div>
+</body>
+</html>

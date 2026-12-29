@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Connexion — SamaDesk</title>
+  <link rel="stylesheet" href="../css/auth.css">
+</head>
+<body class="auth-page">
+  <main class="auth-layout">
+    <section class="auth-brand">
+      <a class="brand brand-light" href="../index.html"><span class="brand-mark">S</span><span>SamaDesk</span></a>
+      <div class="brand-message"><span class="eyebrow eyebrow-light">HEUREUX DE VOUS REVOIR</span><h1>Retrouvez<br>votre espace.</h1><p>Connectez-vous pour retrouver vos demandes et consulter leur état d'avancement.</p></div>
+      <p class="brand-footer">Simple. Clair. Organisé.</p>
+    </section>
+    <section class="auth-content">
+      <form class="auth-card" id="formConnexion">
+        <div class="auth-topline"><a href="../index.html">← Retour à l'accueil</a></div>
+        <span class="eyebrow">VOTRE ESPACE PERSONNEL</span><h2>Connexion</h2>
+        <p class="auth-description">Entrez vos identifiants pour continuer.</p>
+        <div class="form-group"><label for="email">Adresse e-mail</label><input class="form-control" type="email" id="email" name="email" placeholder="vous@exemple.com" autocomplete="email" required></div>
+        <div class="form-group"><label for="motdepasse">Mot de passe</label><input class="form-control" type="password" id="motdepasse" name="motdepasse" placeholder="Votre mot de passe" autocomplete="current-password" required></div>
+        <button class="button button-primary button-full" type="submit">Se connecter <span aria-hidden="true">→</span></button>
+        <p class="auth-footnote">Vous n'avez pas encore de compte ? <a href="inscription.html">Créer un compte</a></p>
+      </form>
+    </section>
+  </main>
+</body>
+<script type="module" src="../js/app.js"></script>
+</html>

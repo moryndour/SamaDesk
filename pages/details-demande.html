@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Détails de la demande — SamaDesk</title>
+  <link rel="stylesheet" href="../css/app.css">
+</head>
+<body>
+<div class="app-shell">
+  <aside class="sidebar">
+    <a class="brand" href="dashboard.html"><span class="brand-mark">S</span><span>SamaDesk</span></a>
+    <span class="sidebar-label">MENU PRINCIPAL</span>
+    <nav class="nav-list" aria-label="Navigation principale"><a class="nav-link " href="dashboard.html"><span class="nav-symbol">▦</span>Tableau de bord</a>\n<a class="nav-link " href="nouvelle-demande.html"><span class="nav-symbol">＋</span>Nouvelle demande</a>\n<a class="nav-link active" href="mes-demandes.html"><span class="nav-symbol">▤</span>Mes demandes</a>\n<a class="nav-link " href="notifications.html"><span class="nav-symbol">♧</span>Notifications</a>\n<a class="nav-link " href="profil.html"><span class="nav-symbol">◉</span>Mon profil</a></nav>
+    <div class="sidebar-bottom">
+      <div class="profile-mini"><span class="avatar">U</span><span><strong>Mon espace</strong><small>Compte utilisateur</small></span></div>
+    </div>
+  </aside>
+  <main class="main-area">
+    <header class="topbar"><span class="topbar-title">ESPACE PERSONNEL</span><div class="topbar-actions"><a class="notification-link" href="notifications.html" aria-label="Notifications">♧<span class="notification-dot"></span></a><span class="avatar">U</span></div></header>
+    <div class="page-content">
+<div class="page-heading"><div><span class="eyebrow">SUIVI DE DEMANDE</span><h1>Détails de la demande</h1><p>Consultez les informations et l'évolution de votre demande.</p></div><a class="button button-outline" href="mes-demandes.html">← Retour aux demandes</a></div>
+<div class="detail-layout">
+  <section class="panel">
+    <div class="detail-section"><div class="detail-label">RÉFÉRENCE</div><div class="detail-value" id="detailReference">—</div><div style="margin-top:13px"><span class="status status-pending" id="detailStatut">En attente</span></div></div>
+    <div class="detail-section"><h3>Informations sur la demande</h3><div class="detail-grid"><div><div class="detail-label">Objet</div><div class="detail-value" id="detailObjet">—</div></div><div><div class="detail-label">Type</div><div class="detail-value" id="detailType">—</div></div><div><div class="detail-label">Date d'envoi</div><div class="detail-value" id="detailDate">—</div></div><div><div class="detail-label">Priorité</div><div class="detail-value" id="detailPriorite">—</div></div></div></div>
+    <div class="detail-section"><h3>Description</h3><p class="muted" id="detailDescription">Les détails de votre demande apparaîtront ici.</p></div>
+  </section>
+  <aside class="panel"><div class="detail-section"><h3>Suivi du traitement</h3><p class="muted">L'historique des changements de statut apparaîtra dans cette partie.</p><div id="historiqueDemande" class="empty-state"><div class="empty-icon">◷</div><p>Aucune mise à jour disponible.</p></div></div></aside>
+</div>
+</div>
+  </main>
+</div>
+</body>
+</html>
